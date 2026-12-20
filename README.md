@@ -75,4 +75,4 @@ Feito com HTML, CSS e JavaScript puros. Hospedado na [Vercel](https://vercel.com
 
 - [ ] Trocar números, simulação e depoimento por dados reais
 - [ ] Colocar os links de WhatsApp e Instagram no rodapé
-- [ ] Confirmar o e-mail de contato
+- [ ] Trocar o e-mail de contato (`contato@reata.example` é fictício)
